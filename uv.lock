@@ -158,7 +158,7 @@ wheels = [
 
 [[package]]
 name = "onnxslim"
-version = "0.1.99"
+version = "0.1.100"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "colorama" },
@@ -167,9 +167,9 @@ dependencies = [
     { name = "packaging" },
     { name = "sympy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fe/ac/8610e7274fe6bf26b6269f91de5a2acd03bfa2133153e691fc93f71a6f64/onnxslim-0.1.99.tar.gz", hash = "sha256:d662d6a6c384b64fe7464527a5865020c4335f8619a4a1272512ca0cc266867c", size = 616093, upload-time = "2026-11-04T03:13:12.228Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7a/20/40628b45187f63251020f0cff113be76e0dd07179404edcff60f114d4bad/onnxslim-0.1.100.tar.gz", hash = "sha256:2ecb61200f558560f1aace5404daf0c184a18214862c0c0461d86cbc0ecaee9c", size = 619291, upload-time = "2026-12-15T02:03:05.438Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/76/d1/063874f0c02d3c00a169bce3ccf24a4f42ffbc4263d4b1593499c39f7a4c/onnxslim-0.1.99-py3-none-any.whl", hash = "sha256:6c6a3ddbbb7c5426f8f9c38ed1917bb4ab6335919c7d973328ba520faca469e4", size = 248552, upload-time = "2026-11-04T03:13:10.931Z" },
+    { url = "https://files.pythonhosted.org/packages/53/ba/5a3b8677e749ffec33618b83e4ca44fdb6a27f6215a70e70c4836365d82b/onnxslim-0.1.100-py3-none-any.whl", hash = "sha256:b906fbd190920664bed51fbe87f2d21e897ac3a04d9d47429fd37e71405d0fe9", size = 250229, upload-time = "2026-12-15T02:03:04.238Z" },
 ]
 
 [[package]]
